@@ -1,0 +1,18 @@
+# Build outputs & binaries
+**/build/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/Makefile
+作业/concurrency_cases
+
+# Reports & local helper files
+*.docx
+*.pdf
+.backup/
+每次操作前必读.txt
+
+# macOS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/*.log
